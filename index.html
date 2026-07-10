@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Assistência e Consultoria em Tecnologia — Resolvemos qualquer problema digital</title>
-  <meta name="description" content="Conserto, atualização, recuperação de dados, remoção de vírus e ajuda com tecnologia. Atendimento paciente, sem enrolação e com preço justo. Agende uma conversa gratuita." />
+  <meta name="description"
+    content="Conserto, atualização, recuperação de dados, remoção de vírus e ajuda com tecnologia. Atendimento paciente, sem enrolação e com preço justo. Agende uma conversa gratuita." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
 
   <style>
     :root {
@@ -35,9 +39,13 @@
       --font-body: "Nunito Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
@@ -50,7 +58,9 @@
       text-rendering: optimizeLegibility;
     }
 
-    h1, h2, h3 {
+    h1,
+    h2,
+    h3 {
       font-family: var(--font-display);
       font-weight: 600;
       line-height: 1.12;
@@ -58,11 +68,18 @@
       margin: 0;
     }
 
-    p { margin: 0; }
+    p {
+      margin: 0;
+    }
 
-    a { color: inherit; }
+    a {
+      color: inherit;
+    }
 
-    img { max-width: 100%; display: block; }
+    img {
+      max-width: 100%;
+      display: block;
+    }
 
     .wrap {
       width: 100%;
@@ -71,7 +88,9 @@
       padding: 0 24px;
     }
 
-    section { padding: 84px 0; }
+    section {
+      padding: 84px 0;
+    }
 
     .eyebrow {
       display: inline-block;
@@ -87,9 +106,20 @@
       margin-bottom: 22px;
     }
 
-    .section-head { max-width: 640px; margin-bottom: 44px; }
-    .section-head h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); }
-    .section-head p { color: var(--ink-soft); margin-top: 16px; font-size: 1.08rem; }
+    .section-head {
+      max-width: 640px;
+      margin-bottom: 44px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+    }
+
+    .section-head p {
+      color: var(--ink-soft);
+      margin-top: 16px;
+      font-size: 1.08rem;
+    }
 
     /* ---------- Buttons ---------- */
     .btn {
@@ -108,20 +138,34 @@
       border-radius: 999px;
       transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
     }
+
     .btn-primary {
       background: var(--honey);
       color: var(--ink);
       box-shadow: var(--shadow-sm);
     }
-    .btn-primary:hover { background: var(--honey-dark); transform: translateY(-2px); }
+
+    .btn-primary:hover {
+      background: var(--honey-dark);
+      transform: translateY(-2px);
+    }
+
     .btn-ghost {
       background: transparent;
       color: var(--teal-dark);
       border: 2px solid var(--sage-line);
       padding: 16px 28px;
     }
-    .btn-ghost:hover { background: var(--sage); transform: translateY(-2px); }
-    .btn-sm { padding: 13px 22px; font-size: 0.98rem; }
+
+    .btn-ghost:hover {
+      background: var(--sage);
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 13px 22px;
+      font-size: 0.98rem;
+    }
 
     :focus-visible {
       outline: 3px solid var(--teal);
@@ -138,6 +182,7 @@
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--line);
     }
+
     .nav {
       display: flex;
       align-items: center;
@@ -145,6 +190,7 @@
       gap: 20px;
       height: 74px;
     }
+
     .brand {
       display: flex;
       align-items: center;
@@ -155,8 +201,10 @@
       text-decoration: none;
       color: var(--ink);
     }
+
     .brand-mark {
-      width: 38px; height: 38px;
+      width: 38px;
+      height: 38px;
       flex: 0 0 38px;
       border-radius: 11px;
       background: var(--teal);
@@ -164,6 +212,7 @@
       display: grid;
       place-items: center;
     }
+
     .nav-links {
       display: flex;
       align-items: center;
@@ -172,6 +221,7 @@
       margin: 0;
       padding: 0;
     }
+
     .nav-links a {
       text-decoration: none;
       font-weight: 700;
@@ -179,8 +229,17 @@
       color: var(--ink-soft);
       transition: color 0.15s ease;
     }
-    .nav-links a:hover { color: var(--teal); }
-    .nav-cta { display: flex; align-items: center; gap: 14px; }
+
+    .nav-links a:hover {
+      color: var(--teal);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
     .menu-toggle {
       display: none;
       background: none;
@@ -189,39 +248,49 @@
       padding: 8px 10px;
       cursor: pointer;
     }
+
     .menu-toggle span {
-      display: block; width: 22px; height: 2px;
-      background: var(--ink); margin: 4px 0; border-radius: 2px;
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--ink);
+      margin: 4px 0;
+      border-radius: 2px;
     }
 
     /* ---------- Hero ---------- */
     .hero {
       padding: 72px 0 88px;
       background:
-        radial-gradient(1100px 520px at 82% -8%, var(--sage) 0%, rgba(228,239,233,0) 60%),
+        radial-gradient(1100px 520px at 82% -8%, var(--sage) 0%, rgba(228, 239, 233, 0) 60%),
         var(--paper);
     }
+
     .hero-grid {
       display: grid;
       grid-template-columns: 1.05fr 0.95fr;
       gap: 56px;
       align-items: center;
     }
+
     .hero h1 {
       font-size: clamp(2.4rem, 5.4vw, 4rem);
       letter-spacing: -0.02em;
     }
+
     .hero h1 .accent {
       color: var(--teal);
       font-style: italic;
       font-weight: 500;
     }
+
     .hero-sub {
       margin-top: 22px;
       font-size: 1.18rem;
       color: var(--ink-soft);
       max-width: 34ch;
     }
+
     .hero-list {
       list-style: none;
       margin: 30px 0 0;
@@ -229,15 +298,18 @@
       display: grid;
       gap: 13px;
     }
+
     .hero-list li {
       display: flex;
       align-items: flex-start;
       gap: 12px;
       font-weight: 600;
     }
+
     .check {
       flex: 0 0 24px;
-      width: 24px; height: 24px;
+      width: 24px;
+      height: 24px;
       margin-top: 2px;
       border-radius: 50%;
       background: var(--teal);
@@ -245,7 +317,12 @@
       display: grid;
       place-items: center;
     }
-    .check svg { width: 13px; height: 13px; }
+
+    .check svg {
+      width: 13px;
+      height: 13px;
+    }
+
     .hero-actions {
       margin-top: 34px;
       display: flex;
@@ -253,6 +330,7 @@
       gap: 14px;
       align-items: center;
     }
+
     .friction {
       margin-top: 16px;
       font-size: 0.98rem;
@@ -270,6 +348,7 @@
       box-shadow: var(--shadow);
       padding: 26px;
     }
+
     .report-top {
       display: flex;
       align-items: center;
@@ -277,7 +356,12 @@
       padding-bottom: 18px;
       border-bottom: 1px dashed var(--line);
     }
-    .report-top strong { font-family: var(--font-display); font-size: 1.15rem; }
+
+    .report-top strong {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+    }
+
     .report-badge {
       font-size: 0.78rem;
       font-weight: 800;
@@ -288,6 +372,7 @@
       padding: 6px 12px;
       border-radius: 999px;
     }
+
     .report-row {
       display: flex;
       align-items: center;
@@ -295,14 +380,35 @@
       padding: 15px 0;
       border-bottom: 1px solid var(--line);
     }
-    .report-row:last-child { border-bottom: none; }
-    .report-row .label { color: var(--ink-soft); font-weight: 600; }
-    .report-row .ok {
-      display: inline-flex; align-items: center; gap: 7px;
-      font-weight: 800; color: var(--teal);
+
+    .report-row:last-child {
+      border-bottom: none;
     }
-    .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--teal); }
-    .dot.warn { background: var(--honey-dark); }
+
+    .report-row .label {
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
+    .report-row .ok {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 800;
+      color: var(--teal);
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+
+    .dot.warn {
+      background: var(--honey-dark);
+    }
+
     .report-foot {
       margin-top: 18px;
       background: var(--sage);
@@ -326,28 +432,47 @@
       font-weight: 700;
       font-size: 0.95rem;
     }
-    .trust-strip span { display: inline-flex; align-items: center; gap: 8px; }
-    .stars { color: var(--honey-dark); letter-spacing: 2px; }
+
+    .trust-strip span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .stars {
+      color: var(--honey-dark);
+      letter-spacing: 2px;
+    }
 
     /* ---------- Lead ---------- */
-    .lead { background: var(--teal); color: #fff; }
+    .lead {
+      background: var(--teal);
+      color: #fff;
+    }
+
     .lead-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 28px;
     }
+
     .lead-card {
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: var(--radius);
       padding: 30px;
     }
+
     .lead-card h3 {
       color: #fff;
       font-size: 1.35rem;
       margin-bottom: 10px;
     }
-    .lead-card p { color: rgba(255,255,255,0.82); }
+
+    .lead-card p {
+      color: rgba(255, 255, 255, 0.82);
+    }
+
     .lead-kicker {
       display: block;
       font-weight: 800;
@@ -364,6 +489,7 @@
       grid-template-columns: repeat(3, 1fr);
       gap: 22px;
     }
+
     .review {
       background: var(--paper-2);
       border: 1px solid var(--line);
@@ -371,22 +497,46 @@
       padding: 26px;
       box-shadow: var(--shadow-sm);
     }
-    .review .stars { font-size: 1.05rem; margin-bottom: 12px; }
+
+    .review .stars {
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+    }
+
     .review blockquote {
       margin: 0 0 18px;
       font-size: 1.08rem;
       font-family: var(--font-display);
       line-height: 1.4;
     }
-    .review .who { display: flex; align-items: center; gap: 12px; }
-    .avatar {
-      width: 42px; height: 42px; border-radius: 50%;
-      background: var(--sage); color: var(--teal-dark);
-      display: grid; place-items: center;
-      font-weight: 800; font-size: 0.95rem;
+
+    .review .who {
+      display: flex;
+      align-items: center;
+      gap: 12px;
     }
-    .who .name { font-weight: 800; font-size: 0.98rem; }
-    .who .role { color: var(--ink-soft); font-size: 0.88rem; }
+
+    .avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--sage);
+      color: var(--teal-dark);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+
+    .who .name {
+      font-weight: 800;
+      font-size: 0.98rem;
+    }
+
+    .who .role {
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+    }
 
     .media {
       margin-top: 36px;
@@ -399,6 +549,7 @@
       color: var(--ink-soft);
       font-weight: 700;
     }
+
     .media .tag {
       background: var(--paper-2);
       border: 1px solid var(--line);
@@ -413,6 +564,7 @@
       grid-template-columns: repeat(3, 1fr);
       gap: 22px;
     }
+
     .card {
       background: var(--paper-2);
       border: 1px solid var(--line);
@@ -420,37 +572,76 @@
       padding: 30px;
       transition: transform 0.18s ease, box-shadow 0.2s ease;
     }
-    .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
     .card-ico {
-      width: 52px; height: 52px;
+      width: 52px;
+      height: 52px;
       border-radius: 14px;
       background: var(--sage);
       color: var(--teal);
-      display: grid; place-items: center;
+      display: grid;
+      place-items: center;
       margin-bottom: 18px;
     }
-    .card-ico svg { width: 26px; height: 26px; }
-    .card h3 { font-size: 1.25rem; margin-bottom: 8px; }
-    .card p { color: var(--ink-soft); font-size: 1rem; }
+
+    .card-ico svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--ink-soft);
+      font-size: 1rem;
+    }
 
     /* ---------- Differentiators + table ---------- */
-    .diff { background: var(--sage); }
+    .diff {
+      background: var(--sage);
+    }
+
     .diff-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 44px;
       align-items: start;
     }
-    .diff-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+
+    .diff-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 16px;
+    }
+
     .diff-list li {
-      display: flex; gap: 14px; align-items: flex-start;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
       background: var(--paper-2);
       border: 1px solid var(--sage-line);
       border-radius: var(--radius-sm);
       padding: 18px 20px;
     }
-    .diff-list strong { display: block; }
-    .diff-list span { color: var(--ink-soft); font-size: 0.97rem; }
+
+    .diff-list strong {
+      display: block;
+    }
+
+    .diff-list span {
+      color: var(--ink-soft);
+      font-size: 0.97rem;
+    }
 
     .compare {
       background: var(--paper-2);
@@ -459,7 +650,12 @@
       overflow: hidden;
       box-shadow: var(--shadow-sm);
     }
-    table { width: 100%; border-collapse: collapse; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
     table thead th {
       text-align: left;
       font-family: var(--font-body);
@@ -469,17 +665,35 @@
       background: var(--teal);
       color: #fff;
     }
-    table thead th:not(:first-child) { text-align: center; }
+
+    table thead th:not(:first-child) {
+      text-align: center;
+    }
+
     table tbody td {
       padding: 16px 20px;
       border-top: 1px solid var(--line);
       font-weight: 600;
       font-size: 0.98rem;
     }
-    table tbody td:not(:first-child) { text-align: center; }
-    .yes { color: var(--teal); font-weight: 800; }
-    .no { color: #B23B3B; font-weight: 800; }
-    table tbody tr:nth-child(even) { background: #FBFAF6; }
+
+    table tbody td:not(:first-child) {
+      text-align: center;
+    }
+
+    .yes {
+      color: var(--teal);
+      font-weight: 800;
+    }
+
+    .no {
+      color: #B23B3B;
+      font-weight: 800;
+    }
+
+    table tbody tr:nth-child(even) {
+      background: #FBFAF6;
+    }
 
     /* ---------- How it works ---------- */
     .steps {
@@ -488,6 +702,7 @@
       gap: 22px;
       counter-reset: step;
     }
+
     .step {
       background: var(--paper-2);
       border: 1px solid var(--line);
@@ -495,42 +710,92 @@
       padding: 30px 26px;
       position: relative;
     }
+
     .step-num {
-      width: 46px; height: 46px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
       background: var(--honey);
       color: var(--ink);
-      display: grid; place-items: center;
+      display: grid;
+      place-items: center;
       font-family: var(--font-display);
       font-weight: 700;
       font-size: 1.35rem;
       margin-bottom: 18px;
     }
-    .step h3 { font-size: 1.18rem; margin-bottom: 8px; }
-    .step p { color: var(--ink-soft); font-size: 0.98rem; }
+
+    .step h3 {
+      font-size: 1.18rem;
+      margin-bottom: 8px;
+    }
+
+    .step p {
+      color: var(--ink-soft);
+      font-size: 0.98rem;
+    }
 
     /* ---------- Offer / CTA band ---------- */
-    .offer { background: var(--teal-dark); color: #fff; }
+    .offer {
+      background: var(--teal-dark);
+      color: #fff;
+    }
+
     .offer-grid {
       display: grid;
       grid-template-columns: 1.1fr 0.9fr;
       gap: 48px;
       align-items: center;
     }
-    .offer h2 { color: #fff; font-size: clamp(2rem, 4vw, 2.9rem); }
-    .offer-list { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 13px; }
-    .offer-list li { display: flex; gap: 12px; align-items: flex-start; font-weight: 600; }
-    .offer-list .check { background: var(--honey); color: var(--ink); }
+
+    .offer h2 {
+      color: #fff;
+      font-size: clamp(2rem, 4vw, 2.9rem);
+    }
+
+    .offer-list {
+      list-style: none;
+      margin: 26px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 13px;
+    }
+
+    .offer-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-weight: 600;
+    }
+
+    .offer-list .check {
+      background: var(--honey);
+      color: var(--ink);
+    }
+
     .offer-box {
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: var(--radius);
       padding: 34px;
       text-align: center;
     }
-    .offer-box h3 { color: #fff; font-size: 1.5rem; margin-bottom: 8px; }
-    .offer-box p { color: rgba(255,255,255,0.8); margin-bottom: 22px; }
-    .offer-box .friction { color: rgba(255,255,255,0.75); justify-content: center; }
+
+    .offer-box h3 {
+      color: #fff;
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    .offer-box p {
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 22px;
+    }
+
+    .offer-box .friction {
+      color: rgba(255, 255, 255, 0.75);
+      justify-content: center;
+    }
 
     /* ---------- About ---------- */
     .about-grid {
@@ -539,6 +804,7 @@
       gap: 48px;
       align-items: center;
     }
+
     .about-photo {
       background: var(--sage);
       border: 1px solid var(--sage-line);
@@ -550,9 +816,21 @@
       text-align: center;
       padding: 24px;
     }
-    .about-photo span { font-weight: 700; color: var(--teal-dark); }
-    .about-grid h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
-    .about-grid p { color: var(--ink-soft); margin-top: 18px; font-size: 1.08rem; }
+
+    .about-photo span {
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+
+    .about-grid h2 {
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+    }
+
+    .about-grid p {
+      color: var(--ink-soft);
+      margin-top: 18px;
+      font-size: 1.08rem;
+    }
 
     /* ---------- Archetypes ---------- */
     .who-grid {
@@ -560,6 +838,7 @@
       grid-template-columns: repeat(2, 1fr);
       gap: 22px;
     }
+
     .who-card {
       background: var(--paper-2);
       border: 1px solid var(--line);
@@ -567,8 +846,17 @@
       border-radius: var(--radius);
       padding: 28px;
     }
-    .who-card h3 { font-size: 1.2rem; margin-bottom: 6px; }
-    .who-card .pain { color: var(--ink-soft); margin-bottom: 14px; }
+
+    .who-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .who-card .pain {
+      color: var(--ink-soft);
+      margin-bottom: 14px;
+    }
+
     .who-card .quote {
       font-family: var(--font-display);
       font-style: italic;
@@ -579,7 +867,11 @@
     }
 
     /* ---------- FAQ ---------- */
-    .faq { max-width: 820px; margin: 0 auto; }
+    .faq {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
     .faq-item {
       background: var(--paper-2);
       border: 1px solid var(--line);
@@ -587,6 +879,7 @@
       margin-bottom: 14px;
       overflow: hidden;
     }
+
     .faq-q {
       width: 100%;
       background: none;
@@ -603,18 +896,27 @@
       justify-content: space-between;
       gap: 16px;
     }
+
     .faq-q .icon {
       flex: 0 0 26px;
-      width: 26px; height: 26px;
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
       background: var(--sage);
       color: var(--teal);
-      display: grid; place-items: center;
+      display: grid;
+      place-items: center;
       font-weight: 800;
       transition: transform 0.2s ease, background 0.2s ease;
     }
+
     .faq-item[open] .faq-q .icon,
-    .faq-q[aria-expanded="true"] .icon { transform: rotate(45deg); background: var(--honey); color: var(--ink); }
+    .faq-q[aria-expanded="true"] .icon {
+      transform: rotate(45deg);
+      background: var(--honey);
+      color: var(--ink);
+    }
+
     .faq-a {
       padding: 0 24px;
       max-height: 0;
@@ -622,12 +924,27 @@
       color: var(--ink-soft);
       transition: max-height 0.28s ease, padding 0.28s ease;
     }
-    .faq-a.open { padding: 0 24px 24px; max-height: 320px; }
+
+    .faq-a.open {
+      padding: 0 24px 24px;
+      max-height: 320px;
+    }
 
     /* ---------- Full stop ---------- */
-    .finale { text-align: center; }
-    .finale .eyebrow { margin-bottom: 20px; }
-    .finale h2 { font-size: clamp(2rem, 4.6vw, 3rem); max-width: 16ch; margin: 0 auto; }
+    .finale {
+      text-align: center;
+    }
+
+    .finale .eyebrow {
+      margin-bottom: 20px;
+    }
+
+    .finale h2 {
+      font-size: clamp(2rem, 4.6vw, 3rem);
+      max-width: 16ch;
+      margin: 0 auto;
+    }
+
     .finale .pills {
       display: flex;
       flex-wrap: wrap;
@@ -635,6 +952,7 @@
       gap: 12px;
       margin: 30px 0 34px;
     }
+
     .finale .pill {
       background: var(--paper-2);
       border: 1px solid var(--line);
@@ -642,17 +960,24 @@
       padding: 11px 20px;
       font-weight: 700;
       font-size: 0.98rem;
-      display: inline-flex; align-items: center; gap: 9px;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
     }
-    .finale .friction { justify-content: center; margin-top: 18px; }
+
+    .finale .friction {
+      justify-content: center;
+      margin-top: 18px;
+    }
 
     /* ---------- Footer ---------- */
     footer {
       background: var(--ink);
-      color: rgba(255,255,255,0.72);
+      color: rgba(255, 255, 255, 0.72);
       padding: 54px 0 40px;
       font-size: 0.95rem;
     }
+
     .foot-grid {
       display: flex;
       flex-wrap: wrap;
@@ -660,59 +985,131 @@
       gap: 24px;
       align-items: flex-start;
     }
-    footer .brand { color: #fff; margin-bottom: 12px; }
-    footer .brand-mark { background: var(--honey); color: var(--ink); }
-    .foot-links { display: flex; flex-wrap: wrap; gap: 22px; list-style: none; margin: 0; padding: 0; }
-    .foot-links a { text-decoration: none; color: rgba(255,255,255,0.72); font-weight: 700; }
-    .foot-links a:hover { color: #fff; }
+
+    footer .brand {
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    footer .brand-mark {
+      background: var(--honey);
+      color: var(--ink);
+    }
+
+    .foot-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .foot-links a {
+      text-decoration: none;
+      color: rgba(255, 255, 255, 0.72);
+      font-weight: 700;
+    }
+
+    .foot-links a:hover {
+      color: #fff;
+    }
+
     .foot-note {
       margin-top: 32px;
       padding-top: 22px;
-      border-top: 1px solid rgba(255,255,255,0.14);
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
       font-size: 0.85rem;
-      color: rgba(255,255,255,0.5);
+      color: rgba(255, 255, 255, 0.5);
     }
 
     /* ---------- Responsive ---------- */
     @media (max-width: 940px) {
+
       .hero-grid,
       .diff-grid,
       .offer-grid,
-      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
       .lead-grid,
       .reviews,
-      .cards { grid-template-columns: 1fr; }
-      .steps { grid-template-columns: 1fr 1fr; }
-      .who-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
-      .menu-toggle { display: block; }
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .steps {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .who-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
       .nav-menu-open .nav-links {
         display: flex;
         position: absolute;
-        top: 74px; left: 0; right: 0;
+        top: 74px;
+        left: 0;
+        right: 0;
         flex-direction: column;
         gap: 0;
         background: var(--paper);
         border-bottom: 1px solid var(--line);
         padding: 12px 24px 22px;
       }
-      .nav-menu-open .nav-links li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+
+      .nav-menu-open .nav-links li {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+      }
     }
 
     @media (max-width: 560px) {
-      body { font-size: 17px; }
-      section { padding: 62px 0; }
-      .steps { grid-template-columns: 1fr; }
-      .nav-cta .btn:not(.menu-toggle) { display: none; }
-      .hero-actions .btn { width: 100%; }
+      body {
+        font-size: 17px;
+      }
+
+      section {
+        padding: 62px 0;
+      }
+
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-cta .btn:not(.menu-toggle) {
+        display: none;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      * { transition: none !important; animation: none !important; }
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        transition: none !important;
+        animation: none !important;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <!-- ===================== HEADER ===================== -->
@@ -720,9 +1117,13 @@
     <div class="wrap nav" id="nav">
       <a class="brand" href="#topo" aria-label="Página inicial">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+          </svg>
         </span>
-        [Nome do Negócio]
+        Cattus
       </a>
 
       <ul class="nav-links">
@@ -747,13 +1148,26 @@
       <div>
         <span class="eyebrow">Para famílias, idosos e quem já brigou com o computador</span>
         <h1>Problema com tecnologia? <span class="accent">Fale com uma pessoa de verdade</span> que resolve.</h1>
-        <p class="hero-sub">A gente escuta primeiro, explica em português claro e conserta — sem enrolação e com preço justo.</p>
+        <p class="hero-sub">A gente escuta primeiro, explica em português claro e conserta — sem enrolação e com preço
+          justo.</p>
 
         <ul class="hero-list">
-          <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Conversa gratuita e sem termos técnicos difíceis</li>
-          <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Uma equipe só para tudo: conserto, upgrade, vírus, recuperação de dados e mais</li>
-          <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Preço acessível e transparente — sem surpresa na conta</li>
-          <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Atendimento paciente, ótimo para quem não tem intimidade com tecnologia</li>
+          <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span> Conversa gratuita e sem termos técnicos difíceis</li>
+          <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span> Uma equipe só para tudo: conserto, upgrade, vírus, recuperação de dados e mais</li>
+          <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span> Preço acessível e transparente — sem surpresa na conta</li>
+          <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span> Atendimento paciente, ótimo para quem não tem intimidade com tecnologia</li>
         </ul>
 
         <div class="hero-actions">
@@ -761,7 +1175,10 @@
           <a class="btn btn-ghost" href="#servicos">Ver o que resolvemos</a>
         </div>
         <p class="friction">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          </svg>
           Sem compromisso e sem pressão — é só uma conversa sobre o seu problema.
         </p>
 
@@ -784,7 +1201,7 @@
         </div>
         <div class="report-row">
           <span class="label">Temperatura do equipamento</span>
-          <span class="ok"><span class="dot warn"></span> Alta — pasta trocada</span>
+          <span class="ok"><span class="dot warn"></span> Alta - pasta trocada</span>
         </div>
         <div class="report-row">
           <span class="label">Integridade do sistema</span>
@@ -795,7 +1212,11 @@
           <span class="ok"><span class="dot"></span> Limpo</span>
         </div>
         <div class="report-foot">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <path d="M14 2v6h6" />
+          </svg>
           Você recebe um relatório simples do que foi checado.
         </div>
       </div>
@@ -809,7 +1230,8 @@
         <div class="lead-card">
           <span class="lead-kicker">Quem somos</span>
           <h3>Anos ajudando gente de verdade</h3>
-          <p>São <strong>[inserir nº] anos</strong> consertando, atualizando e explicando tecnologia — do notebook da vovó ao PC do gamer.</p>
+          <p>São <strong>[inserir nº] anos</strong> consertando, atualizando e explicando tecnologia — do notebook da
+            vovó ao PC do gamer.</p>
         </div>
         <div class="lead-card">
           <span class="lead-kicker">A dor</span>
@@ -819,7 +1241,8 @@
         <div class="lead-card">
           <span class="lead-kicker">A solução</span>
           <h3>Com a gente é diferente</h3>
-          <p>Explicação clara, preço justo e uma pessoa de verdade que te atende. Seja qual for o problema, provavelmente a gente resolve.</p>
+          <p>Explicação clara, preço justo e uma pessoa de verdade que te atende. Seja qual for o problema,
+            provavelmente a gente resolve.</p>
         </div>
       </div>
     </div>
@@ -840,7 +1263,10 @@
           <blockquote>“Finalmente alguém que explicou o problema sem me fazer sentir burra.”</blockquote>
           <div class="who">
             <span class="avatar" aria-hidden="true">M</span>
-            <div><div class="name">[Nome / Iniciais]</div><div class="role">Cliente</div></div>
+            <div>
+              <div class="name">Dimitri</div>
+              <div class="role">Cliente</div>
+            </div>
           </div>
         </div>
         <div class="review">
@@ -848,7 +1274,10 @@
           <blockquote>“Consertou o notebook do meu pai no mesmo dia. E cobrou justo.”</blockquote>
           <div class="who">
             <span class="avatar" aria-hidden="true">J</span>
-            <div><div class="name">[Nome / Iniciais]</div><div class="role">Cliente</div></div>
+            <div>
+              <div class="name">Issa</div>
+              <div class="role">Cliente</div>
+            </div>
           </div>
         </div>
         <div class="review">
@@ -856,7 +1285,10 @@
           <blockquote>“Recuperou fotos que eu achava que tinha perdido para sempre.”</blockquote>
           <div class="who">
             <span class="avatar" aria-hidden="true">A</span>
-            <div><div class="name">[Nome / Iniciais]</div><div class="role">Cliente</div></div>
+            <div>
+              <div class="name">Joaquim</div>
+              <div class="role">Cliente</div>
+            </div>
           </div>
         </div>
       </div>
@@ -880,32 +1312,54 @@
 
       <div class="cards">
         <div class="card">
-          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div>
+          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2 3 14h9l-1 8 10-12h-9z" />
+            </svg></div>
           <h3>Mais velocidade</h3>
           <p>Troca para SSD, mais memória RAM e remoção de programas inúteis que deixam tudo lento.</p>
         </div>
         <div class="card">
-          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg></div>
           <h3>Tranquilidade</h3>
           <p>Vírus removidos, dados protegidos e backup em dia. Seu equipamento seguro.</p>
         </div>
         <div class="card">
-          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></svg></div>
+          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="9" cy="9" r="2" />
+              <path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21" />
+            </svg></div>
           <h3>Suas memórias de volta</h3>
           <p>Recuperação de arquivos e digitalização de fotos, discos e vídeos antigos.</p>
         </div>
         <div class="card">
-          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <path d="M9 22V12h6v10" />
+            </svg></div>
           <h3>Casa conectada</h3>
           <p>Lâmpadas inteligentes, assistentes de voz e câmeras de segurança instalados do jeito certo.</p>
         </div>
         <div class="card">
-          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h.01M10 12h.01M14 12h.01M18 12h.01"/></svg></div>
+          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="6" width="20" height="12" rx="2" />
+              <path d="M6 12h.01M10 12h.01M14 12h.01M18 12h.01" />
+            </svg></div>
           <h3>Feito para você</h3>
           <p>Montagem de PC sob medida para jogos, trabalho ou uso do dia a dia, no seu orçamento.</p>
         </div>
         <div class="card">
-          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <div class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 6 9 17l-5-5" />
+            </svg></div>
           <h3>Aprender sem medo</h3>
           <p>Aulinhas rápidas e pacientes para usar celular, computador e aplicativos do dia a dia.</p>
         </div>
@@ -924,27 +1378,50 @@
       <div class="diff-grid">
         <ul class="diff-list">
           <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <div><strong>Preço justo e transparente</strong><span>Você sabe quanto vai custar antes de a gente começar.</span></div>
+            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span>
+            <div><strong>Preço justo e transparente</strong><span>Você sabe quanto vai custar antes de a gente
+                começar.</span></div>
           </li>
           <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <div><strong>Explicação em português claro</strong><span>Nada de termos técnicos que ninguém entende.</span></div>
+            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span>
+            <div><strong>Explicação em português claro</strong><span>Nada de termos técnicos que ninguém entende.</span>
+            </div>
           </li>
           <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <div><strong>Uma equipe para quase tudo</strong><span>Hardware, software, dados, rede e casa inteligente no mesmo lugar.</span></div>
+            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span>
+            <div><strong>Uma equipe para quase tudo</strong><span>Hardware, software, dados, rede e casa inteligente no
+                mesmo lugar.</span></div>
           </li>
           <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <div><strong>Relatório de diagnóstico incluso</strong><span>Você vê exatamente o que foi verificado e encontrado.</span></div>
+            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span>
+            <div><strong>Relatório de diagnóstico incluso</strong><span>Você vê exatamente o que foi verificado e
+                encontrado.</span></div>
           </li>
           <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <div><strong>Paciência de sobra</strong><span>Atendimento tranquilo para idosos e quem está começando.</span></div>
+            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span>
+            <div><strong>Paciência de sobra</strong><span>Atendimento tranquilo para idosos e quem está
+                começando.</span></div>
           </li>
           <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span>
             <div><strong>Prazo que a gente cumpre</strong><span>Prazos realistas, sem promessa vazia.</span></div>
           </li>
         </ul>
@@ -1029,22 +1506,39 @@
     <div class="wrap">
       <div class="offer-grid">
         <div>
-          <span class="eyebrow" style="background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.2);color:#fff;">A oferta</span>
+          <span class="eyebrow"
+            style="background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.2);color:#fff;">A oferta</span>
           <h2>Agende sua conversa gratuita hoje</h2>
           <ul class="offer-list">
-            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Cobre tudo: conserto, upgrade, recuperação de dados, vírus, casa inteligente e mais</li>
-            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Atendimento amigável e sem julgamentos</li>
-            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Preço justo e transparente, sem taxa escondida</li>
-            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Relatório de diagnóstico incluso em cada serviço</li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg></span> Cobre tudo: conserto, upgrade, recuperação de dados, vírus, casa inteligente e mais</li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg></span> Atendimento amigável e sem julgamentos</li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg></span> Preço justo e transparente, sem taxa escondida</li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg></span> Relatório de diagnóstico incluso em cada serviço</li>
           </ul>
         </div>
 
         <div class="offer-box">
           <h3>Vamos conversar?</h3>
           <p>É rápido, gratuito e sem compromisso.</p>
-          <a class="btn btn-primary" href="[inserir link do WhatsApp / formulário]" style="width:100%;">Agendar conversa gratuita</a>
+          <a class="btn btn-primary" href="[inserir link do WhatsApp / formulário]" style="width:100%;">Agendar conversa
+            gratuita</a>
           <p class="friction" style="margin-top:16px;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
             Sem compromisso. Só um conselho honesto sobre o seu aparelho.
           </p>
         </div>
@@ -1061,7 +1555,9 @@
       <div>
         <span class="eyebrow">Quem faz acontecer</span>
         <h2>As pessoas por trás do atendimento</h2>
-        <p>[Inserir uma apresentação curta. Exemplo: “A gente começou porque estava cansado de ver amigos e familiares sendo cobrados caro — ou ignorados — pelas grandes assistências. Nosso objetivo é simples: consertar sua tecnologia, explicar o que aconteceu e te tratar como pessoa, não como número de senha.”]</p>
+        <p>[Inserir uma apresentação curta. Exemplo: “A gente começou porque estava cansado de ver amigos e familiares
+          sendo cobrados caro — ou ignorados — pelas grandes assistências. Nosso objetivo é simples: consertar sua
+          tecnologia, explicar o que aconteceu e te tratar como pessoa, não como número de senha.”]</p>
       </div>
     </div>
   </section>
@@ -1109,28 +1605,48 @@
 
       <div class="faq">
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Preciso entender de computador para ser atendido?<span class="icon" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>De jeito nenhum — é exatamente para você que a gente existe. Explicamos tudo com paciência.</p></div>
+          <button class="faq-q" aria-expanded="false">Preciso entender de computador para ser atendido?<span
+              class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>De jeito nenhum — é exatamente para você que a gente existe. Explicamos tudo com paciência.</p>
+          </div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Quanto custa a conversa inicial?<span class="icon" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>Nada. A primeira conversa é sempre gratuita e sem compromisso.</p></div>
+          <button class="faq-q" aria-expanded="false">Quanto custa a conversa inicial?<span class="icon"
+              aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>Nada. A primeira conversa é sempre gratuita e sem compromisso.</p>
+          </div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">E se o meu aparelho não tiver conserto?<span class="icon" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>A gente te diz com honestidade e ajuda a pensar nas opções — sem empurrar serviço que você não precisa.</p></div>
+          <button class="faq-q" aria-expanded="false">E se o meu aparelho não tiver conserto?<span class="icon"
+              aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>A gente te diz com honestidade e ajuda a pensar nas opções — sem empurrar serviço que você não precisa.
+            </p>
+          </div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Vocês atendem aparelhos ou consoles antigos?<span class="icon" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>Na maioria dos casos, sim — inclusive limpeza, troca de pasta térmica e recuperação de contas esquecidas pelo dono legítimo. É só perguntar.</p></div>
+          <button class="faq-q" aria-expanded="false">Vocês atendem aparelhos ou consoles antigos?<span class="icon"
+              aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>Na maioria dos casos, sim — inclusive limpeza, troca de pasta térmica e recuperação de contas esquecidas
+              pelo dono legítimo. É só perguntar.</p>
+          </div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Vocês vão até minha casa ou eu levo o aparelho?<span class="icon" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>[Inserir: descrever as opções disponíveis, como atendimento a domicílio e/ou ponto de retirada.]</p></div>
+          <button class="faq-q" aria-expanded="false">Vocês vão até minha casa ou eu levo o aparelho?<span class="icon"
+              aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>[Inserir: descrever as opções disponíveis, como atendimento a domicílio e/ou ponto de retirada.]</p>
+          </div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Meus dados ficam seguros com vocês?<span class="icon" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>Sim. Tratamos seus arquivos e aparelhos com cuidado e total confidencialidade.</p></div>
+          <button class="faq-q" aria-expanded="false">Meus dados ficam seguros com vocês?<span class="icon"
+              aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>Sim. Tratamos seus arquivos e aparelhos com cuidado e total confidencialidade.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -1143,7 +1659,8 @@
       <h2>Pronto para parar de brigar com a sua tecnologia?</h2>
 
       <div class="pills">
-        <span class="pill"><span class="dot" aria-hidden="true"></span> Uma equipe para conserto, upgrade e recuperação</span>
+        <span class="pill"><span class="dot" aria-hidden="true"></span> Uma equipe para conserto, upgrade e
+          recuperação</span>
         <span class="pill"><span class="dot" aria-hidden="true"></span> Ajuda paciente e sem julgamentos</span>
         <span class="pill"><span class="dot" aria-hidden="true"></span> Preço justo e transparente</span>
         <span class="pill"><span class="dot" aria-hidden="true"></span> Diagnóstico gratuito, sem compromisso</span>
@@ -1152,7 +1669,10 @@
       <a class="btn btn-primary" href="#agendar">Agendar conversa gratuita</a>
 
       <p class="friction">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        </svg>
         Sem pressão. Sem venda forçada. Só ajuda honesta com a sua tecnologia.
       </p>
     </div>
@@ -1165,9 +1685,13 @@
         <div>
           <a class="brand" href="#topo">
             <span class="brand-mark" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
             </span>
-            [Nome do Negócio]
+            Cattus
           </a>
           <p>Assistência e consultoria em tecnologia para resolver qualquer problema digital.</p>
           <p style="margin-top:8px;">[Inserir contato: telefone / WhatsApp / e-mail]</p>
@@ -1180,7 +1704,8 @@
           <li><a href="#agendar">Agendar</a></li>
         </ul>
       </div>
-      <p class="foot-note">© <span id="ano"></span> [Nome do Negócio]. Todos os direitos reservados. Serviços de desbloqueio limitados à recuperação de contas esquecidas pelo dono legítimo do aparelho.</p>
+      <p class="foot-note">© <span id="ano"></span> Cattus. Todos os direitos reservados. Serviços de
+        desbloqueio limitados à recuperação de contas esquecidas pelo dono legítimo do aparelho.</p>
     </div>
   </footer>
 
@@ -1228,4 +1753,5 @@
   </script>
 
 </body>
+
 </html>
